@@ -3,7 +3,7 @@
 </p>
 
 <h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Java+Full+Stack+Dev+in+the+making+%F0%9F%9A%80;Ex-QA+Tester+(I+find+your+bugs+%F0%9F%95%B5%EF%B8%8F);Lecturer+%40+SR+University+%F0%9F%8E%93;React+%2B+Spring+Boot+Enthusiast+%E2%9A%A1;Grinding+DSA+%26+Building+Cool+Stuff+%F0%9F%92%BB" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Java+%26+Python+Full+Stack+Dev+%F0%9F%9A%80;Ex-QA+Tester+(I+find+your+bugs+%F0%9F%95%B5%EF%B8%8F);Lecturer+%40+SR+University+%F0%9F%8E%93;React%2C+React+Native+%26+Spring+Boot+%E2%9A%A1;Grinding+DSA+%26+Building+Cool+Stuff+%F0%9F%92%BB" />
 </h3>
 
 <p align="center">
@@ -17,12 +17,12 @@
 
 ### 🛸 `whoami` — The Lore
 
-> **TL;DR:** Ex-Manual Tester (8 mos) turned **Java Full Stack Developer** & **University Lecturer**. I used to get paid to break apps; now I build them so they don't break. ✨
+> **TL;DR:** Ex-Manual Tester (8 mos) turned **Full Stack & Mobile Developer** & **University Lecturer**. I used to get paid to break apps; now I build them across web and mobile so they don't break. ✨
 
 * 🔄 **The Plot Twist:** Transitioning from QA to Full Stack means I code with a *"how would a user break this?"* mindset from day one.
-* 🛠️ **The Vibe:** Crafting snappy, responsive frontends in **React** and rock-solid backends with **Java, Spring Boot & SQL**.
+* 🛠️ **The Vibe:** Crafting snappy web & mobile apps in **React & React Native**, backed by **Java, Spring Boot, Python, MongoDB & SQL**.
 * 🎓 **Day Job:** Dropping tech knowledge as a Lecturer at **SR University**.
-* 🤝 **Status:** Actively hunting for **Frontend, Java, or Full Stack roles**, internships, and chaotic-good collabs. Let's ship something cool!
+* 🤝 **Status:** Actively hunting for **Frontend, Java, Mobile, or Full Stack roles**, internships, and chaotic-good collabs. Let's ship something cool!
 
 ---
 
@@ -31,10 +31,11 @@
 ### 🧰 The Arsenal (Tech Stack)
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,react,js,html,css,bootstrap,nodejs,mysql,git,github,postman,figma&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=java,spring,python,react,js,html,css,bootstrap,nodejs,mongodb,mysql,git,github,postman,figma&theme=dark" />
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
   <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white"/>
   <img src="https://img.shields.io/badge/Jenkins-2C5263?style=for-the-badge&logo=jenkins&logoColor=white"/>
   <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
@@ -69,7 +70,7 @@
       <h4>⚡ Skill Tree Upgrades</h4>
       <ul>
         <li>☕ <b>Advanced Java & Spring Boot</b> (Microservices mode)</li>
-        <li>🌐 <b>End-to-End Full Stack Architecture</b></li>
+        <li>📱 <b>Cross-Platform Mobile Apps</b> (React Native)</li>
         <li>🧩 <b>DSA & LeetCode</b> (Fighting for my life daily)</li>
         <li>🏗️ <b>System Design</b> (Making things scale)</li>
       </ul>
