@@ -78,7 +78,6 @@
     <td width="50%" valign="top">
       <h4>🏆 2026 Main Quests</h4>
       <ul>
-        <li>💼 <b>Land a Full Stack Dev Role</b> (Manifesting ✨)</li>
         <li>🚀 <b>Ship 7+ Real-World Projects</b> (No tutorial hell)</li>
         <li>📈 <b>Level up Problem Solving</b></li>
         <li>🌍 <b>Contribute to Open Source</b></li>
